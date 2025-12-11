@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #FFF2C6;
+    color: #333;
+    padding-top: 50px;
+    margin: 0;
+}
+
+#game-screen, #video-screen {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.hidden {
+    display: none; 
+}
+
+/* --- Game Canvas Styling --- */
+#gameCanvas {
+    border: 3px solid #FFF2C6;
+    background-color: #70c5ce; 
+    display: block;
+    margin: 20px auto;
+    cursor: pointer;
+}
+
+#game-status {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* --- Video Styling --- */
+#birthday-video {
+    width: 100%;
+    max-width: 560px; 
+    height: auto; 
+    border: 5px solid #ff80ab;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 600px) {
+    
+    #game-screen, #video-screen {
+        max-width: 95%;
+        padding: 10px;
+    }
+
+    
+    h1 {
+        font-size: 1.5em;
+    }
+
+   
+    #gameCanvas {
+        width: 300px;
+        height: 300px;
+    }
+
+   
+    #birthday-video {
+        max-height: 200px;
+    }
+}
+
+
+.game-status-icon {
+    width: 30px; 
+    height: 30px;
+    vertical-align: middle; 
+    margin-left: 10px; 
+    display: inline-block;
+}
